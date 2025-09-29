@@ -1,0 +1,90 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="100dp"
+    android:orientation="horizontal"
+    android:padding="8dp"
+    android:gravity="center"
+    android:layout_gravity="center_horizontal"
+    android:background="@color/app_color1" >
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_marginHorizontal="20dp">
+
+        <TextView
+            android:id="@+id/player1TextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="23sp"
+            android:layout_marginBottom="2dp"
+            android:textColor="@color/player1_color"
+            android:fontFamily="@font/custom_font2"/>
+
+        <TextView
+            android:id="@+id/points1TextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/custom_font1"
+            android:textSize="21sp"
+            android:textColor="@color/player1_color" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_marginHorizontal="20dp">
+
+        <TextView
+            android:id="@+id/player2TextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Player 2: "
+            android:fontFamily="@font/custom_font2"
+            android:textSize="23sp"
+            android:layout_marginEnd="2dp"
+            android:textColor="@color/player2_color"/>
+
+        <TextView
+            android:id="@+id/points2TextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:fontFamily="@font/custom_font1"
+            android:textSize="21sp"
+            android:textColor="@color/player2_color" />
+
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_marginHorizontal="20dp">
+
+        <TextView
+            android:id="@+id/winnerPlayerTextView"
+            android:textColor="@color/app_color2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Chi beve? "
+            android:fontFamily="@font/custom_font2"
+            android:textSize="23sp"/>
+
+        <TextView
+            android:id="@+id/winnerTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:fontFamily="@font/custom_font1"
+            android:textSize="21sp"/>
+    </LinearLayout>
+
+
+</LinearLayout>

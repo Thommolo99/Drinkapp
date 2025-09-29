@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:tools="http://schemas.android.com/tools"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:context=".TouchingFacesActivity"
+        android:background="@color/app_color1">
+
+        <TextView
+            android:id="@+id/player1"
+            android:layout_width="@dimen/TouchingFacesTextViewWidth"
+            android:layout_height="@dimen/TouchingFacesTextViewHeigth"
+            android:layout_gravity="bottom|end"
+            android:layout_marginEnd="24dp"
+            android:layout_marginBottom="145dp"
+            android:background="@drawable/card_intro_background"
+            android:fontFamily="@font/custom_font4"
+            android:gravity="center"
+            android:padding="4dp"
+            android:textColor="@color/player2_color"
+            android:textSize="28sp"
+            android:text="."/>
+
+        <TextView
+            android:id="@+id/player0"
+            android:background="@drawable/card_intro_background"
+            android:layout_width="@dimen/TouchingFacesTextViewWidth"
+            android:layout_height="@dimen/TouchingFacesTextViewHeigth"
+            android:layout_gravity="top|start"
+            android:layout_marginStart="24dp"
+            android:layout_marginTop="145dp"
+            android:gravity="center"
+            android:padding="4dp"
+            android:textSize="28sp"
+            android:textColor="@color/player1_color"
+            android:fontFamily="@font/custom_font4"
+            android:text="."/>
+
+        <ImageView
+            android:id="@+id/imageView0"
+            android:layout_width="@dimen/TouchingFacesImageViewWidth"
+            android:layout_height="@dimen/TouchingFacesImageViewHeigth"
+            android:layout_gravity="top|start"
+            android:layout_marginTop="200dp"
+            android:layout_marginStart="52dp"
+            android:src="@android:drawable/ic_menu_camera" />
+
+        <ImageView
+            android:id="@+id/imageView1"
+            android:layout_width="@dimen/TouchingFacesImageViewWidth"
+            android:layout_height="@dimen/TouchingFacesImageViewHeigth"
+            android:layout_gravity="bottom|end"
+            android:layout_marginEnd="52dp"
+            android:layout_marginBottom="200dp"
+            android:src="@android:drawable/ic_menu_camera" />
+
+        <ImageView
+            android:id="@+id/imageView0_1"
+            android:layout_width="@dimen/TouchingFacesImageViewWidth"
+            android:layout_height="@dimen/TouchingFacesImageViewHeigth"
+            android:layout_gravity="start|bottom"
+            android:layout_marginBottom="424dp"
+            android:layout_marginStart="37dp"
+            android:visibility="invisible"
+            android:src="@android:drawable/ic_menu_camera" />
+        <ImageView
+            android:id="@+id/imageView0_2"
+            android:layout_width="@dimen/TouchingFacesImageViewWidth"
+            android:layout_height="@dimen/TouchingFacesImageViewHeigth"
+            android:layout_gravity="start|bottom"
+            android:layout_marginBottom="424dp"
+            android:layout_marginStart="37dp"
+            android:visibility="invisible"
+            android:src="@android:drawable/ic_menu_camera" />
+        <ImageView
+            android:id="@+id/imageView1_1"
+            android:layout_width="@dimen/TouchingFacesImageViewWidth"
+            android:layout_height="@dimen/TouchingFacesImageViewHeigth"
+            android:layout_gravity="start|bottom"
+            android:layout_marginBottom="424dp"
+            android:layout_marginStart="37dp"
+            android:visibility="invisible"
+            android:src="@android:drawable/ic_menu_camera" />
+        <ImageView
+            android:id="@+id/imageView1_2"
+            android:layout_width="@dimen/TouchingFacesImageViewWidth"
+            android:layout_height="@dimen/TouchingFacesImageViewHeigth"
+            android:layout_gravity="start|bottom"
+            android:layout_marginBottom="424dp"
+            android:layout_marginStart="37dp"
+            android:visibility="invisible"
+            android:src="@android:drawable/ic_menu_camera" />
+
+        <TextView
+            android:id="@+id/centralText"
+            android:padding="15dp"
+            android:background="@drawable/card_intro_background"
+            android:textAlignment="center"
+            android:layout_width="358dp"
+            android:layout_height="56dp"
+            android:layout_gravity="center"
+            android:fontFamily="@font/custom_font2"
+            android:gravity="center"
+            android:text="Scattatevi un selfie"
+            android:textColor="@color/app_color2"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/next"
+            android:layout_width="@dimen/TouchingFacesTextViewWidth"
+            android:layout_height="@dimen/TouchingFacesTextViewHeigth"
+            android:layout_gravity="bottom|center"
+            android:layout_marginBottom="200dp"
+            android:gravity="center"
+            android:textColor="@color/app_color2"
+            android:fontFamily="@font/custom_font4"
+            android:textSize="25sp"
+            android:visibility="invisible"
+            android:text="prosegui"/>
+
+    </FrameLayout>
+</layout>
